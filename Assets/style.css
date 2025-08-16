@@ -190,6 +190,7 @@ nav a:hover {
     position: relative;
     margin-bottom: 100px;
 }
+
 .twoo_boxes {
     width: 100%;
     display: flex;
@@ -292,6 +293,7 @@ nav a:hover {
 .content_container {
     text-align: center;
     color: #2d465e;
+
 }
 
 .content_container h2 {
@@ -448,7 +450,8 @@ nav a:hover {
     margin-bottom: 20px;
 
 }
-.bara_box button{
+
+.bara_box button {
     height: 50px;
     width: 180px;
     border: none;
@@ -457,71 +460,83 @@ nav a:hover {
     border: 1px solid white;
     background: none;
     color: white;
-    background-color: 
- color-mix(in srgb, white 15%, transparent);
- font-size: 17px;
+    background-color:
+        color-mix(in srgb, white 15%, transparent);
+    font-size: 17px;
 }
-.bara_box button:hover{
+
+.bara_box button:hover {
     background-color: white;
     border: none;
     color: #0d83fd;
     transition: all 0.5s ease-in-out;
 }
-.lined_logo{
+
+.lined_logo {
     display: flex;
     justify-content: space-between;
     gap: 10px;
     margin-top: 80px;
     margin-bottom: 20px;
 }
-.logo_child{
+
+.logo_child {
     width: 16.6%;
     overflow: hidden;
     display: flex;
     justify-content: center;
 }
-.logo_child img{
+
+.logo_child img {
     height: 40px;
 }
-.small_circles{
-   display: flex;
-   justify-content: center;
-   gap: 2px;
+
+.small_circles {
+    display: flex;
+    justify-content: center;
+    gap: 2px;
     margin-bottom: 80px;
 }
-.small_circles div{
+
+.small_circles div {
     height: 15px;
     width: 15px;
     border-radius: 50%;
     background-color: gray;
 }
-.big_gray{
+
+.big_gray {
     background-color: #f3f9ff;
-   
+
     padding-top: 50px;
     height: 700px;
 }
-.testimonial_divs{
+
+.testimonial_divs {
     margin-top: 50px;
     display: flex;
     gap: 50px;
 }
-.testimonial_child{
+
+.testimonial_child {
     height: 220px;
     width: 50%;
     background-color: white;
     padding: 30px;
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
 }
-.stars_div{
+
+.stars_div {
     display: flex;
     color: orange;
     margin-top: 10px;
 }
-.testimonial_child p{
+
+.testimonial_child p {
     margin-top: 20px;
 }
-.nmber_div{
+
+.nmber_div {
     display: flex;
     justify-content: space-between;
     margin-top: 50px;
@@ -529,38 +544,45 @@ nav a:hover {
     padding-left: 30px;
     padding-right: 30px;
 }
-.nmber_child .content_container h2{
+
+.nmber_child .content_container h2 {
     font-size: 45px !important;
 }
-.icon{
+
+.icon {
     height: 65px;
     width: 70px;
-        background: 
- color-mix(in srgb, #0d83fd, transparent 90%);
- display: flex;
- align-items: center;
- justify-content: center;
- border-radius: 10px;
+    background:
+        color-mix(in srgb, #0d83fd, transparent 90%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
 }
-.person_details .icon{
+
+.person_details .icon {
     width: 20%;
 }
-.service_child h4{
+
+.service_child h4 {
     margin-top: 50px;
     font-size: 25px;
     font-weight: 300;
 }
-.testimonial_service{
+
+.testimonial_service {
     margin-top: 40px;
     display: flex;
     gap: 20px;
     color: #2d465e;
     line-height: 1.5;
 }
-.icon_parent{
+
+.icon_parent {
     width: 30%;
 }
-.service_child{
+
+.service_child {
     height: 220px;
     width: 50%;
     background-color: white;
@@ -568,13 +590,15 @@ nav a:hover {
     box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
     border-radius: 10px;
 }
-.bigg_gray{
-     background-color: #f3f9ff;
+
+.bigg_gray {
+    background-color: #f3f9ff;
     margin-top: 80px;
     padding-top: 50px;
     /* height: 700px; */
 }
-.testimonial_service1{
+
+.testimonial_service1 {
     margin-top: 40px;
     display: flex;
     gap: 20px;
@@ -582,7 +606,8 @@ nav a:hover {
     line-height: 1.5;
     margin-bottom: 80px;
 }
-.prices_parent{
+
+.prices_parent {
     width: 100%;
     height: 580px;
     margin-top: 80px;
@@ -590,54 +615,65 @@ nav a:hover {
     gap: 30px;
     margin-bottom: 80px;
 }
-.prices_child1{
+
+.prices_child1 {
     width: 33.33%;
     background-color: white;
     height: 95%;
     border-radius: 10px;
     padding: 30px;
 }
-.prices_child1 h3{
+
+.prices_child1 h3 {
     font-size: 25px;
     font-weight: 200;
     color: #2d465e;
 }
-.prices_child1 h2{
+
+.prices_child1 h2 {
     font-size: 60px;
     margin-top: 10px;
     margin-bottom: 20px;
 }
-.prices_child1 h2 sup,.prices_child2 h2 sup{
+
+.prices_child1 h2 sup,
+.prices_child2 h2 sup {
     font-size: 25px;
 }
-.prices_child1 h2 span,.prices_child2 h2 span{
+
+.prices_child1 h2 span,
+.prices_child2 h2 span {
     font-size: 20px;
-    color: 
- color-mix(in srgb, #212529
-, transparent 40%);
+    color:
+        color-mix(in srgb, #212529, transparent 40%);
 }
-.prices_child2 h2 span{
+
+.prices_child2 h2 span {
     font-size: 20px;
     color: white;
 }
-.prices_child1 p{
+
+.prices_child1 p {
     margin-bottom: 20px;
-     color: #2d465e;
+    color: #2d465e;
 }
-.prices_child1 h5{
+
+.prices_child1 h5 {
     color: #2d465e;
     font-size: 20px;
     font-weight: 400;
     margin-bottom: 20px;
 }
-.flex_div{
+
+.flex_div {
     display: flex;
     gap: 20px;
     color: #2d465e;
     font-size: 18px;
     /* align-items: center; */
 }
-.prices_child1 button{
+
+.prices_child1 button {
     background-color: #0d83fd;
     width: 90%;
     margin: auto;
@@ -648,35 +684,52 @@ nav a:hover {
     color: white;
     font-size: 20px;
 }
-.prices_child2{
+
+.prices_child2 {
     width: 33.33%;
     background-color: #0d83fd;
     border-radius: 10px;
     padding: 30px;
     height: 100%;
+    position: relative;
 }
-.prices_child2 h3{
+
+.prices_child2 h3 {
     font-size: 25px;
     font-weight: 200;
     color: white;
 }
-.prices_child2 h2{
+
+.prices_child2 h2 {
     font-size: 60px;
     margin-top: 10px;
     margin-bottom: 20px;
     color: white;
 }
-.prices_child2 p{
+
+.prices_child2 p {
     margin-bottom: 20px;
-     color: white;
+    color: white;
 }
-.prices_child2 h5{
+
+.prices_child2 h5 {
     color: white;
     font-size: 20px;
     font-weight: 400;
     margin-bottom: 20px;
 }
-.prices_child2 button{
+.testimonial_service1{
+    position: relative;
+}
+.prices_child2 .position_div {
+    position: absolute;
+    top: 10px;
+    background-color: white;
+    width: 80px;
+    height: 30px;
+}
+
+.prices_child2 button {
     background-color: white;
     width: 90%;
     margin: auto;
@@ -687,13 +740,15 @@ nav a:hover {
     color: #0d83fd;
     font-size: 20px;
 }
-.first_box h2{
+
+.first_box h2 {
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 1rem;
     color: #2d465e;
 }
-.question_box{
+
+.question_box {
     width: 100%;
     height: 60px;
     background-color: white;
@@ -701,31 +756,37 @@ nav a:hover {
     border-radius: 10px;
     margin-bottom: 10px;
 }
-.margin{
+
+.margin {
     margin-bottom: 70px;
 }
-.action_div{
+
+.action_div {
     height: 350px;
     width: 100%;
     background-color: #0d83fd;
     padding-top: 80px;
     text-align: center;
 }
-.action_container{
+
+.action_container {
     margin: auto;
     width: 80%;
 }
-.action_container h3{
+
+.action_container h3 {
     font-size: 30px;
     color: white;
 }
-.action_container p{
+
+.action_container p {
     color: white;
     font-size: 18px;
     margin-top: 20px;
     line-height: 1.5;
 }
-.action_container button{
+
+.action_container button {
     margin-top: 20px;
     background: none;
     border: none;
@@ -736,6 +797,31 @@ nav a:hover {
     border-radius: 50px;
     font-size: 18px;
 }
-.action_container button:hover{
+
+.action_container button:hover {
     border: 2px solid white;
+}
+
+.two_div {
+    width: 100%;
+    height: 620px;
+    margin-top: 80px;
+    
+}
+.first_div{
+    width: 41.88888%;
+    height: 100%;
+    background-color: #0d83fd;
+    border-radius: 10px;
+    padding: 50px;
+    color: white;
+}
+.first_div h2{
+    font-size: 35px;
+    font-weight: 200;
+    margin-bottom: 20px;
+}
+.first_div p{
+    color: rgb(222, 220, 220);
+    line-height: 1.5;
 }
