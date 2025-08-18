@@ -1073,6 +1073,10 @@ footer {
 .margin_logo {
     margin-bottom: 20px;
 }
+.btn_div{
+    display: flex;
+    justify-content: center;
+}
 
 .footer_sub {
     width: 33.33333333%;
@@ -1330,9 +1334,12 @@ footer p {
         width: 100%;
         height: 700px;
     }
-
+    .customers-badge{
+        height: 150px;
+        width: 80%;
+    }
     .margin_detail {
-        margin-top: 80px;
+        margin-top: 150px !important;
     }
 
     .twoo_boxes {
@@ -1352,10 +1359,6 @@ footer p {
     .second_div {
         width: 100%;
         padding: 20px;
-    }
-
-    .btn_div button {
-        margin-left: 1px;
     }
 
     .big_gray {
@@ -1538,7 +1541,7 @@ footer p {
 
     .service_child {
         height: 250px;
-        padding: 10px;
+        padding: 80px;
     }
 
     .service_child h4 {
