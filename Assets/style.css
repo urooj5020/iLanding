@@ -4,6 +4,13 @@
     box-sizing: border-box;
     font-family: "Nunito", sans-serif;
 }
+.wrapper{
+    max-width: 1800px;
+    margin: auto;
+}
+body{
+    min-width: 330px;
+}
 
 .background {
     background: linear-gradient(135deg,
