@@ -1144,7 +1144,10 @@ footer p {
     .hero_section {
         flex-direction: column;
     }
-
+    .first_box4{
+        margin-top: 300px;
+        width: 100%;
+    }
     .written_content {
         width: 100%;
         text-align: center;
@@ -1555,7 +1558,7 @@ footer p {
     }
 
     .first_box4 {
-        margin-top: 420px;
+        margin-top: 500px;
         width: 100%;
 
     }
