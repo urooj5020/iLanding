@@ -143,7 +143,10 @@ nav a:hover {
 .btn_child :hover {
     color: #0d83fd;
 }
-
+.other_content{
+    width: 50%;
+    position: relative;
+}
 .other_content img {
     height: 500px;
 }
@@ -247,7 +250,7 @@ nav a:hover {
 
 .second_box {
     width: 50%;
-
+    position: relative;
 }
 
 .second_box #lower_img {
@@ -315,19 +318,79 @@ nav a:hover {
     justify-content: center;
 }
 
-.content_container h2:after {
-    content: "";
-    position: absolute;
-    display: block;
-    width: 50px;
-    height: 3px;
-    background: var(--accent-color);
-    left: 0;
-    right: 0;
-    bottom: 0;
-    margin: auto;
-}
 
+.content_container h2::after {
+  content: "";
+  display: block;
+  width: 60px;      
+  height: 3px;     
+  background: #0d6efd;
+  margin: 8px auto 0; 
+  border-radius: 3px;
+} 
+.customers-badge{
+    height: 120px;
+    width: 300px;
+    position: absolute;
+    bottom: 30px;
+    right: 40px;
+    background-color: white;
+    border-radius: 10px;
+   animation: float-badge 2s ease-in-out infinite;
+    /* will-change: transform; */
+    max-width: 300px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    animation-direction: alternate-reverse
+
+}
+@keyframes float-badge{
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
+.customer-avatars{
+    display: flex;
+    padding: 15px;
+    position: relative;
+}
+.avatar{
+    height: 40px !important;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+.avatar2{
+     position: absolute;
+    left: 40px;
+}
+.avatar3{
+     position: absolute;
+    left: 70px;
+}
+.avatar4{
+     position: absolute;
+    left: 100px;
+}
+.avatar5{
+     position: absolute;
+    left: 130px;
+}
+.more{
+    background-color: #0d6efd;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    left: 155px;
+    border: 2px solid white;
+} 
+.paragraph{
+    text-align: center;
+    color: #212529;
+    background-color: white;
+}
 .three_btn {
     margin: auto;
     width: 30%;
@@ -392,7 +455,26 @@ nav a:hover {
 .phone_parent {
     display: flex;
 }
-
+.floating_div{
+    background-color: #0d6efd;
+    height: 100px;
+    width: 300px;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    border-radius: 10px;
+    position: absolute;
+    bottom: 40px;
+    right: 20px;
+     animation: float-badge 2s ease-in-out infinite;
+    /* will-change: transform; */
+    max-width: 300px;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    animation-direction: alternate-reverse
+}
+.floating_div p{
+   color: white;
+}
 .phone_written {
     width: 33.33%;
     padding-top: 80px;
